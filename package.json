@@ -1,0 +1,23 @@
+{
+  "name": "chatapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:server": "pnpm --filter @chatapp/server dev",
+    "dev:web": "pnpm --filter @chatapp/web dev",
+    "dev:desktop": "pnpm --filter @chatapp/desktop dev",
+    "build": "pnpm -r build",
+    "build:server": "pnpm --filter @chatapp/server build",
+    "build:web": "pnpm --filter @chatapp/web build",
+    "build:desktop": "pnpm --filter @chatapp/desktop build",
+    "clean": "pnpm -r exec rm -rf dist node_modules"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
